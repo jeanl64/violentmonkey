@@ -53,7 +53,7 @@
     "babel-plugin-transform-regex": "^6.1.0",
     "cm5-css-mode-mod": "github:openstyles/cm5-css-mode-mod#semver:v1.0.23",
     "cross-env": "^10.1.0",
-    "cross-spawn": "^7.0.3",
+    "cross-spawn": "^7.1.1",
     "crx3": "^2.0.0",
     "deepmerge": "^4.3.1",
     "del": "^9.0.1",
